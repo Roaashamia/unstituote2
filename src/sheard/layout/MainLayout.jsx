@@ -1,6 +1,6 @@
 import React from 'react';
 import Footer from '../Footer/Footer';
-import Navbar from '../navbar/navbar';
+import Navbar from '../navbar/Navbar';
 
 
 
